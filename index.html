@@ -1,4 +1,153 @@
 <!doctype html>
-<html lang="nl"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Mijn website</title><style>
-*{box-sizing:border-box}body{margin:0;font:17px/1.6 system-ui,sans-serif;color:#25332d;background:#fafaf7}header,section,footer{padding:40px max(6vw,20px)}header{display:flex;justify-content:space-between;align-items:center;padding-block:20px;background:white;flex-wrap:wrap}nav a{margin-left:18px;color:inherit;text-decoration:none}.hero{background:#e1ebe3;padding-block:90px}h1{font-size:clamp(38px,7vw,76px);line-height:1.1;margin:0}h2{font-size:32px}.button{display:inline-block;background:#294c3b;color:white;padding:12px 24px;border-radius:8px;text-decoration:none}.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:24px}.card{background:white;padding:20px;border-radius:12px}.photo{aspect-ratio:4/3;background:#e5e8e4;display:grid;place-items:center;border-radius:8px;color:#52645a}img{max-width:100%;border-radius:8px}footer{background:#294c3b;color:white}
-</style></head><body><header><strong>Mijn website</strong><nav><a href="#home">Home</a><a href="#over">Over</a><a href="#fotos">Foto’s</a><a href="#contact">Contact</a></nav></header><main><section class="hero" id="home"><h1>Welkom op mijn website</h1><p>Schrijf hier een korte introductie.</p><a class="button" href="#over">Ontdek meer</a></section><section id="over"><h2>Over mij</h2><p>Hier komt jouw eigen verhaal.</p></section><section id="fotos"><h2>Foto’s en projecten</h2><div class="grid"><article class="card"><div class="photo">Jouw foto 1</div><h3>Titel 1</h3><p>Jouw tekst.</p></article><article class="card"><div class="photo">Jouw foto 2</div><h3>Titel 2</h3><p>Jouw tekst.</p></article><article class="card"><div class="photo">Jouw foto 3</div><h3>Titel 3</h3><p>Jouw tekst.</p></article></div></section><section id="contact"><h2>Contact</h2><p>Voeg hier jouw contactgegevens toe.</p></section></main><footer>Mijn website</footer></body></html>
+<html lang="nl">
+<head>
+  <meta charset="utf-8">
+  <meta name="robots" content="noindex, nofollow, noarchive">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Jonas Cardinaal — Mijn levensloop</title>
+  <style>
+:root{--paper:#fbf5eb;--ink:#392d27;--muted:#735f51;--rust:#994a31;--line:#d8bda2;--cream:#fffaf2}*{box-sizing:border-box}html{scroll-behavior:smooth}body{margin:0;color:var(--ink);background:var(--paper);font:18px/1.8 system-ui,sans-serif}a{color:inherit;text-underline-offset:5px}a:focus-visible,button:focus-visible{outline:3px solid var(--rust);outline-offset:6px}header,main,footer{max-width:1120px;margin:auto;padding:0 36px}.label{text-transform:uppercase;letter-spacing:.13em;font-size:.78rem;font-weight:700;color:var(--rust)}header{padding-top:38px}nav{display:flex;gap:28px;flex-wrap:wrap;border-bottom:1px solid var(--line);padding-bottom:22px;font-size:.9rem}nav a{text-decoration:none}nav a:hover{color:var(--rust)}.hero{display:grid;grid-template-columns:1.2fr 1fr;gap:50px;align-items:center;padding:72px 0 90px}.hero h1{font:normal clamp(3.5rem,7vw,6.6rem)/1.02 Georgia,serif;letter-spacing:-.055em;margin:22px 0}.hero p{max-width:34ch;color:var(--muted)}.hero figure{margin:0;transform:rotate(3deg);background:var(--cream);padding:14px 14px 20px;box-shadow:0 15px 40px #49311a18}.hero img{width:100%;height:auto;display:block}.hero figcaption{font:italic 1.1rem Georgia,serif;text-align:center;padding-top:15px}h2{font:normal clamp(2.2rem,4vw,3.3rem)/1.15 Georgia,serif;letter-spacing:-.035em;margin:14px 0 32px}h3{font:normal 1.85rem/1.25 Georgia,serif;margin:12px 0 22px}p{max-width:68ch;margin:0 0 20px}section{scroll-margin-top:30px;margin-bottom:80px}.timeline{border-left:1px solid var(--line);margin-left:9px;padding-left:44px}.timeline>article{position:relative;padding:0 0 54px;margin:0 0 54px!important;border-bottom:1px solid var(--line)}.timeline>article:before{content:'';position:absolute;left:-51px;top:6px;width:11px;height:11px;background:var(--rust);border:4px solid var(--paper);box-sizing:content-box;border-radius:50%}.timeline>article:last-child{margin-bottom:0!important;border-bottom:0;padding-bottom:0}.memory{display:grid;grid-template-columns:1.5fr 1fr;gap:38px;align-items:start}.memory figure{margin:0;background:var(--cream);padding:12px;box-shadow:0 8px 24px #49311a12}.memory img{width:100%;height:auto;display:block}.memory figcaption{font-size:.85rem;color:var(--muted);padding:10px 4px 0}.gallery{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:20px;align-items:start;margin-top:30px}.gallery a{display:block;background:var(--cream);padding:9px;box-shadow:0 5px 16px #49311a12}.gallery img{width:100%;height:auto;display:block}.school-gallery{align-items:center}.sideways{aspect-ratio:2208/1242;overflow:hidden;position:relative}.sideways img{position:absolute;width:56.25%;max-width:none;left:50%;top:50%;transform:translate(-50%,-50%) rotate(90deg)}#interview{background:#eee3d2;padding:44px;border-radius:4px}#interview h3{font-size:1.4rem;margin-top:32px}#interview p{padding-bottom:26px;border-bottom:1px solid #d6c5af}#interview p:last-child{border:0;padding-bottom:0}.quote{font:italic clamp(1.7rem,3vw,2.4rem)/1.4 Georgia,serif;color:var(--rust);border-left:3px solid var(--rust);margin:35px 0;padding-left:24px}.reflection-gallery{grid-template-columns:repeat(3,minmax(0,1fr))}.reflection-gallery a:nth-last-child(-n+2){grid-column:auto}.closing{color:var(--muted);font:italic 1.3rem Georgia,serif;margin-top:36px}footer{border-top:1px solid var(--line);padding-top:24px;padding-bottom:40px;display:flex;justify-content:space-between;gap:20px;color:var(--muted);font-size:.85rem}@media(max-width:700px){header,main,footer{padding-left:22px;padding-right:22px}.hero{grid-template-columns:1fr;padding:44px 0 64px;gap:28px}.hero figure{max-width:420px;transform:rotate(1deg)}.memory{grid-template-columns:1fr}.memory figure{max-width:340px}.timeline{padding-left:26px}.timeline>article:before{left:-33px}.gallery,.reflection-gallery{grid-template-columns:repeat(2,minmax(0,1fr));gap:12px}#interview{padding:26px}nav{gap:20px}h3{font-size:1.6rem}footer{flex-direction:column}}@media(max-width:430px){.school-gallery{grid-template-columns:1fr}}@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}}@media print{body{background:white;color:black;font-size:11pt}nav{display:none}.hero{padding:20px 0}.hero h1{font-size:40pt}section{margin-bottom:30px}.timeline>article{break-inside:avoid}.gallery a,.memory figure,.hero figure{box-shadow:none}.label{color:#663822}header,main,footer{max-width:none}}
+
+[hidden]{display:none!important}.section-tabs{position:sticky;top:0;background:var(--paper);z-index:5;padding:16px 0;display:flex;gap:12px;flex-wrap:wrap;border-bottom:1px solid var(--line);margin-bottom:36px}button{font:inherit;cursor:pointer}.section-tabs button,.year-buttons button,.timeline-controls button{border:1px solid var(--line);background:var(--cream);color:var(--ink);border-radius:30px;padding:10px 20px;font-size:1rem}.section-tabs button[aria-pressed=true],.year-buttons button[aria-pressed=true]{background:var(--rust);color:white;border-color:var(--rust)}.year-buttons{display:flex;gap:10px;flex-wrap:wrap;margin:0 0 34px}.timeline-controls{display:flex;align-items:center;justify-content:space-between;gap:12px;margin:32px 0}.timeline-controls button:disabled{opacity:.4;cursor:default}.timeline-controls span{font-size:.9rem;color:var(--muted)}.timeline>article{border:0}.interview-item{border-bottom:1px solid var(--line);padding:20px 0}.interview-item summary{font:normal 1.4rem/1.4 Georgia,serif;cursor:pointer}.interview-item p{margin:20px 0 0}#interview .interview-item p{border:0;padding:0}.photo-button{display:block;width:100%;border:0;padding:0;background:transparent;cursor:zoom-in}.photo-button img{width:100%;height:auto}.gallery button{padding:9px;background:var(--cream);box-shadow:0 5px 16px #49311a12}.gallery .sideways{display:block}.viewer{border:0;background:#211c18;color:white;max-width:95vw;width:1000px;max-height:94vh;padding:18px;border-radius:12px}.viewer::backdrop{background:#160f0cdd}.viewer img{display:block;max-width:100%;max-height:72vh;width:auto;height:auto;margin:auto;object-fit:contain}.viewer header{padding:0 0 12px;display:flex;justify-content:space-between;gap:20px;align-items:center}.viewer button{background:transparent;color:white;border:1px solid #aa9685;padding:8px 18px;border-radius:24px}.viewer footer{padding:16px 0 0;border:0;display:flex;flex-direction:row;align-items:center;color:white}.viewer p{margin:0;font-size:.95rem}.photo-hint{font-size:.9rem;color:var(--muted)}@media print{[hidden]{display:block!important}.section-tabs,.year-buttons,.timeline-controls,.viewer{display:none!important}}
+</style>
+</head>
+<body>
+  <header>
+    <nav aria-label="Onderdelen"><a href="#tijdlijn">Mijn tijdlijn</a><a href="#interview">In gesprek met papa</a><a href="#reflectie">Wie ik nu ben</a></nav>
+    <div class="hero"><div>
+      <div class="label">Mijn levensloop · VWO 5</div>
+      <h1>Jonas<br>Cardinaal</h1>
+      <p>Over voetbal, vriendschap en de mensen bij wie ik me thuis voel.</p>
+      <a href="#tijdlijn">Dit is mijn verhaal</a>
+    </div><figure><img src="het-mooiste-is-samen.jpg" alt="Met zijn drieën samen op een zwart-witfoto" width="996" height="789"><figcaption>Het mooiste is samen.</figcaption></figure></div>
+  </header>
+  <main>
+
+    <section id="tijdlijn">
+      <div class="label">Van mijn eerste wedstrijd tot nu</div><h2>Momenten die bij mij horen</h2>
+      <div class="timeline">
+        <article class="memory">
+          <div>
+            <div class="label">8 jaar · Een mooie herinnering</div>
+            <h3>Mijn eerste voetbalwedstrijd bij SV Laar</h3>
+            <p>Toen ik acht jaar was, speelde ik mijn eerste voetbalwedstrijd bij SV Laar. Papa was mijn trainer en oma stond langs de zijlijn om mij toe te juichen.</p>
+            <p>Dit is een mooie herinnering, omdat voetbal een groot deel van mijn leven is. Uit deze sport haal ik het meeste plezier. Dat was toen zo en dat is nu nog steeds zo.</p>
+          </div>
+          <figure>
+            <img src="jonas-sv-laar.jpg" alt="Jonas als kind in het oranje voetbaltenue van SV Laar" width="360" height="478">
+            <figcaption>Ik in mijn voetbaltenue van SV Laar.</figcaption>
+          </figure>
+        </article>
+        <article style="margin-top:40px">
+          <div class="label">12 jaar · Naar de middelbare school</div>
+          <h3>Een nieuwe klas, blijvende vrienden</h3>
+          <p>Ik weet nog dat ik in de eerste klas het lokaal binnenliep en niemand kende. Toch kon ik meteen goed optrekken met een groepje jongens. Die jongens zijn tot op de dag van vandaag allemaal mijn vrienden gebleven.</p>
+          <p>Op de middelbare school heb ik eigenlijk al mijn huidige vrienden ontmoet, buiten mijn voetbalvrienden om natuurlijk. Als ik terugdenk aan die eerste dag, vind ik het bijzonder dat de jongens die ik toen nog niet kende nu nog steeds bij mijn leven horen.</p>
+          <p>Elke zomervakantie kwamen we met zijn allen bij mij thuis logeren. Dat waren de leukste avonden van de vakantie. Helaas hebben we dat nu al een tijdje niet meer gedaan.</p>
+          <p>We gaan nog wel regelmatig samen een balletje trappen en dan is het altijd lachen. Een groot deel van mijn vriendengroep werkt ook bij de Soos, dus op het werk is het ook kei gezellig.</p>
+          <p>En met Stan en Sebas is geen enkele trip naar de Lidl saai. Die kunnen elkaar zo leuk belachelijk maken. Juist zulke gewone momenten maken het zo leuk om samen te zijn.</p>
+          <div class="gallery school-gallery" aria-label="Herinneringen met mijn schoolvrienden">
+            <a href="schoolvrienden-sneeuw.jpg"><img src="schoolvrienden-sneeuw.jpg" alt="Met vrienden buiten in de sneeuw" loading="lazy"></a>
+            <a class="sideways" href="schoolvrienden-samen.jpg"><img src="schoolvrienden-samen.jpg" alt="Samen met vrienden in een drukke binnenruimte" loading="lazy"></a>
+          </div>
+        </article>
+        <article style="margin-top:40px">
+          <div class="label">14 jaar · Een teleurstelling</div>
+          <h3>Het kampioenschap net mislopen</h3>
+          <p>Toen ik veertien was, verloor ik het kampioenschap op het nippertje. Dat is het moment dat bij mij opkomt als ik denk aan een verdrietige of teleurstellende herinnering.</p>
+          <p>Ik was er kapot van. Ik weet nog dat ik die avond niets kon eten. Samen met mijn teamgenoten heb ik in de kleedkamer een traan gelaten.</p>
+          <p>De volgende dag was eigenlijk weer zoals gewoonlijk. Ik moest weer door en had er die dag niet echt meer last van.</p>
+          <p>Ik heb tot nu toe nog geen echt grote verdrietige momenten meegemaakt. Natuurlijk heb ik weleens kleine dipjes gehad, maar er is verder niets wat ik hier wil vertellen. Volgens mij mag ik van geluk spreken dat dit zo is.</p>
+        </article>
+        <article style="margin-top:40px">
+          <div class="label">14 jaar · Meedraaien bij de Soos</div>
+          <h3>Mijn eerste zondaglunch achter de bar</h3>
+          <p>Eigenlijk help ik al mee bij de Soos sinds papa de zaak heeft. Toen ik veertien was, mocht ik voor het eerst tijdens een zondaglunch achter de bar meedraaien.</p>
+        </article>
+        <article style="margin-top:40px">
+          <div class="label">15 jaar · Een volgende stap op het werk</div>
+          <h3>Voor het eerst sluiten</h3>
+          <p>Toen ik vijftien was, mocht ik voor het eerst ook echt sluiten, bijvoorbeeld op vrijdagavond. Na het meedraaien tijdens de zondaglunch was dat een volgende stap in mijn werk bij de Soos.</p>
+        </article>
+        <article class="memory" style="margin-top:40px">
+          <div>
+            <div class="label">Nu · Wie mij inspireert</div>
+            <h3>Mijn vader als voorbeeld</h3>
+            <p>Mijn vader inspireert mij. Als ik erover nadenk, zou ik er alles voor over hebben om later zo in het leven te staan als hij. Hij houdt van zijn werk, heeft nog tijd voor zijn hobby’s en hoeft zich volgens mij bijna nergens zorgen om te maken.</p>
+            <p>Wat mij vooral inspireert, is dat hij vanuit een flatje op Leuken een best bekende naam in Weert is geworden. Aan wat hij heeft opgebouwd, wil ik later ook mijn steentje bijdragen.</p>
+            <p>Daarnaast vind ik het ontzettend leuk om samen met hem achter de bar plaatjes te draaien en te tappen. Ook die momenten samen maken hem voor mij bijzonder.</p>
+          </div>
+          <figure>
+            <img src="jonas-met-vader.jpg" alt="Jonas en zijn vader samen achter de bar" width="768" height="1024" loading="lazy">
+            <figcaption>Samen met mijn vader achter de bar.</figcaption>
+          </figure>
+        </article>
+      </div>
+    </section>
+    <section id="interview">
+      <div class="label">Het interview · Vijf vragen aan papa</div><h2>In gesprek met mijn vader</h2>
+      <h3>Hoe ben je begonnen met het werk dat je nu doet?</h3>
+      <p>Mijn vader: “Ik ben samen met mijn broer op mijn twintigste begonnen met een kroeg op de Oelemarkt. Eigenlijk ben ik vanuit daar doorgegroeid naar wethouder en toen natuurlijk de Soos. Ook heb ik samen met een van mijn beste vrienden, Frank, een staalbedrijf opgericht.”</p>
+      <h3>Wat was het moeilijkste dat je onderweg hebt meegemaakt?</h3>
+      <p>Mijn vader: “Het verlies van mijn vader toen ik negentien jaar oud was. Het raakt me nu vooral als ik eraan denk dat jij je opa nooit zult ontmoeten.”</p>
+      <h3>Hoe lukt het je om naast je werk ook tijd te hebben voor leuke dingen?</h3>
+      <p>Mijn vader: “Gewoon doen. Dan ben je maar af en toe wat slaperig op het voetbalveld als je de avond ervoor tot laat moest werken. En het is af en toe sowieso verstandig om aan jezelf te denken.”</p>
+      <h3>Hoe vind je dat ik veranderd ben sinds ik klein was?</h3>
+      <p>Mijn vader: “Ik merk, zeker sinds je bij de Soos werkt, dat je steeds verantwoordelijker wordt. En ook steeds… ja, ouder gewoon. Je begint volwassen te worden. Je hebt zelfs al een vriendinnetje. Al die kleine dingen laten me beseffen dat je niet meer de kleine Jonas bent.”</p>
+      <h3>Welke tip zou je mij geven voor later?</h3>
+      <p>Mijn vader: “Heb plezier in wat je doet. Ga niet werken om te werken. Zorg dat je plezier hebt en houdt in je werk en daarbuiten. Zie je vrienden zoveel mogelijk en blijf vooral voetballen zolang je kan.”</p>
+    </section>
+    <section id="reflectie">
+      <div class="label">Terugkijken · Mijn slotreflectie</div>
+      <h2>Bij mijn mensen voel ik me thuis</h2>
+      <p>Als ik terugkijk, merk ik vooral hoeveel de mensen om mij heen voor mij betekenen. Mijn vrienden op het werk en bij de voetbalclub halen het beste in mij naar boven. Bij mijn familie voel ik me fijn en thuis.</p>
+      <p>Dat vertrouwde gevoel is voor mij eigenlijk heel gewoon geworden. Daardoor voel ik me bijna overal op mijn gemak, zolang ik maar een vriend of familielid bij me heb. De mensen met wie ik mijn leven deel, hebben dus veel invloed op wie ik nu ben en hoe ik me voel.</p>
+      <blockquote class="quote">“Mijn vrienden op het werk en bij de voetbalclub halen het beste in mij naar boven.”</blockquote>
+      <div class="gallery reflection-gallery" aria-label="Momenten met de mensen om mij heen">
+        <a href="samen-achter-de-bar.png" aria-label="Bekijk foto: Samen achter de bar bij de Soos"><img src="samen-achter-de-bar.png" alt="Samen achter de bar bij de Soos" loading="lazy"></a>
+        <a href="samen-bij-de-soos.png" aria-label="Bekijk foto: Met zijn drieën bij de Soos"><img src="samen-bij-de-soos.png" alt="Met zijn drieën bij de Soos" loading="lazy"></a>
+        <a href="soos-moment-1.png" aria-label="Bekijk foto: Samen op de foto in de Soos"><img src="soos-moment-1.png" alt="Samen op de foto in de Soos" loading="lazy"></a>
+        <a href="soos-moment-2.png" aria-label="Bekijk foto: Een vrolijk moment samen achter de bar"><img src="soos-moment-2.png" alt="Een vrolijk moment samen achter de bar" loading="lazy"></a>
+        <a href="voetbalteam.jpg" aria-label="Bekijk foto: Het voetbalteam samen in de kleedkamer"><img src="voetbalteam.jpg" alt="Het voetbalteam samen in de kleedkamer" loading="lazy"></a>
+        <a href="familie.jpg" aria-label="Bekijk foto: Een familiefoto buiten onder de bomen"><img src="familie.jpg" alt="Een familiefoto buiten onder de bomen" loading="lazy"></a>
+      </div>
+    </section>
+  </main>
+  <footer><span>Jonas Cardinaal · Mijn levensloop</span><span>Mijn persoonlijke verhaal</span></footer>
+
+<dialog class="viewer" aria-label="Foto groot bekijken">
+<header><p id="photo-caption"></p><button type="button" id="close-photo" aria-label="Sluit foto">Sluiten</button></header>
+<img id="large-photo" alt="">
+<footer><button type="button" id="previous-photo">Vorige foto</button><span id="photo-number"></span><button type="button" id="next-photo">Volgende foto</button></footer>
+</dialog>
+<script>
+const sections=[...document.querySelectorAll('main>section')];
+const navigation=document.querySelector('header nav');
+function showSection(id,move=false){
+ if(!sections.some(s=>s.id===id))id='tijdlijn';
+ sections.forEach(s=>s.hidden=s.id!==id);
+ navigation.querySelectorAll('a').forEach(a=>{if(a.hash==='#'+id)a.setAttribute('aria-current','page');else a.removeAttribute('aria-current')});
+ if(move)document.querySelector('main').scrollIntoView({behavior:matchMedia('(prefers-reduced-motion: reduce)').matches?'instant':'smooth',block:'start'});
+}
+document.querySelectorAll('a[href^="#"]').forEach(a=>a.addEventListener('click',e=>{const id=a.hash.slice(1);if(sections.some(s=>s.id===id)){e.preventDefault();showSection(id,true);history.replaceState(null,'','#'+id)}}));
+window.addEventListener('hashchange',()=>showSection(location.hash.slice(1)));
+showSection(location.hash.slice(1)||'tijdlijn');
+const timeline=document.querySelector('.timeline'); const moments=[...timeline.children];
+const years=['8 jaar','12 jaar','14 · Voetbal','14 · De Soos','15 jaar','Nu'];
+const chooser=document.createElement('div');chooser.className='year-buttons';chooser.setAttribute('aria-label','Kies een moment');
+const controls=document.createElement('div');controls.className='timeline-controls';controls.innerHTML='<button type="button">Vorig moment</button><span aria-live="polite"></span><button type="button">Volgend moment</button>';
+timeline.before(chooser);timeline.after(controls);let current=0;
+years.forEach((y,i)=>{const b=document.createElement('button');b.type='button';b.textContent=y;b.addEventListener('click',()=>selectMoment(i));chooser.append(b)});
+function selectMoment(i){current=i;moments.forEach((m,j)=>m.hidden=i!==j);[...chooser.children].forEach((b,j)=>b.setAttribute('aria-pressed',String(i===j)));controls.children[0].disabled=i===0;controls.children[2].disabled=i===moments.length-1;controls.children[1].textContent=(i+1)+' van '+moments.length;}
+controls.children[0].onclick=()=>selectMoment(Math.max(0,current-1));controls.children[2].onclick=()=>selectMoment(Math.min(moments.length-1,current+1));selectMoment(0);
+document.querySelectorAll('#interview h3').forEach(h=>{const answer=h.nextElementSibling;const d=document.createElement('details');d.className='interview-item';const summary=document.createElement('summary');summary.textContent=h.textContent;h.before(d);d.append(summary,answer);h.remove()});
+const photos=[...document.querySelectorAll('main img,.hero img')];const dialog=document.querySelector('.viewer');let photoIndex=0,opener;
+function drawPhoto(){const source=photos[photoIndex];const img=document.querySelector('#large-photo');img.src=source.src;img.alt=source.alt;img.style.transform='';img.style.maxHeight='72vh';if(source.closest('.sideways')){img.style.transform='rotate(90deg)';img.style.maxHeight='min(65vw,65vh)'}document.querySelector('#photo-caption').textContent=source.alt;document.querySelector('#photo-number').textContent=(photoIndex+1)+' / '+photos.length;}
+photos.forEach((img,i)=>{const link=img.closest('a');const b=document.createElement('button');b.type='button';b.className='photo-button'+(link?.classList.contains('sideways')?' sideways':'');b.setAttribute('aria-label','Vergroot foto: '+img.alt);if(link){link.replaceWith(b);b.append(img)}else{img.before(b);b.append(img)}b.onclick=()=>{opener=b;photoIndex=i;drawPhoto();dialog.showModal()}});
+document.querySelector('#close-photo').onclick=()=>dialog.close();dialog.addEventListener('close',()=>opener?.focus());
+function stepPhoto(n){photoIndex=(photoIndex+n+photos.length)%photos.length;drawPhoto()}
+document.querySelector('#previous-photo').onclick=()=>stepPhoto(-1);document.querySelector('#next-photo').onclick=()=>stepPhoto(1);
+dialog.addEventListener('keydown',e=>{if(e.key==='ArrowLeft'){e.preventDefault();stepPhoto(-1)}if(e.key==='ArrowRight'){e.preventDefault();stepPhoto(1)}});
+</script>
+</body>
+</html>
